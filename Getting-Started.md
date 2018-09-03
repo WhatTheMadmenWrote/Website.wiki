@@ -19,4 +19,4 @@ Ideas, questions, or issues can be posted for discussion inside the discord chan
 * Join Discord - https://discord.gg/7mhP6Bk
 
 ## Decisons
-* Help us choose the title of the Zine - 
+* Help us choose the title of the Zine - https://goo.gl/forms/pAzjX4jKoHKl1yq63
